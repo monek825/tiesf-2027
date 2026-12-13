@@ -73,3 +73,12 @@ Spec: `v2/EXTREME_PLAN.md` (h=12 primary, h=24 secondary; P/MLR/RF/XA conv/XB ph
 - No active agents or processes. Git repo initialised; .gitignore excludes .venv, caches, private chat export, all PDFs (copyright), regenerable pickles/RF joblibs, uncompressed v2 predictions (committed as .gz).
 - Added NEXT_STEPS.md, requirements.txt (+ requirements-lock.txt), README V2/install/licence sections. Removed teammate first names from 2 docs.
 - Remaining tasks: see NEXT_STEPS.md §3 (C1 hold-out sites, C2 ground truth, shallow-inversion feature, rain-event/warning analysis, fair 12 h baseline, DEFENSE_GUIDE V2 update).
+
+# FINAL INTEGRATION (2026-12-13 night)
+- Teammate pushed nothing to GitHub; their work arrived as ~/Downloads/v3.zip → copied to `v3/` (unmodified). V3 = Tw forecasting (CONV vs PGML-hard Stull(T,Td) clamp), compound PM+Tw surges, XH hard-monotone PM model, perturbation + thermodynamic violation tests.
+- Lead concern: XH imposes universal signs on raw rain/wind/BLH (literature says conditional) and drops u/v + BLH tendency (feature-set confound).
+- Running: code audit (→ v3/AUDIT_CODE.md), numeric verification + final table/figures (→ v3/outputs/VERIFY_NUMBERS.md, FINAL_TABLE.md, fig_final_*).
+- Next: FINAL_HANDOFF.md, DEFENSE_GUIDE.md update, commit.
+- [done] Code audit v3/AUDIT_CODE.md (no bugs; XH 56 universal-sign constraints + dropped u/v/blh_tend3 = confound). Numeric verification 19/19 PASS (v3/outputs/VERIFY_NUMBERS.md); FINAL_TABLE.md + fig_final_*.png; XH−XB bootstrap added; Tw violations split (bound vs identity).
+- [done] FINAL_HANDOFF.md (lead), DEFENSE_GUIDE.md Part 2 appended. V1/V2/V3 results preserved.
+## FINAL STATUS: all 3 objectives covered (exploratory). Optional remaining: C1 hold-out sites, C2 ground sensors, XH constraint-vs-feature ablation.

@@ -203,3 +203,61 @@ We tested on four separate time blocks across two years, used a block bootstrap,
 | Biology / health | Why PM2.5 and humid heat harm health. Why extremes matter more than averages. What a real warning system would need. Limits of our claims for public health. |
 
 Everyone: learn the 60-second summary and Section 6. If a question is outside your role, pass it to your teammate: "Our modelling colleague can answer that better."
+
+---
+
+# PART 2: Follow-up experiments (V2 and V3): extremes and physical consistency
+
+The full numbers are in `FINAL_HANDOFF.md`. Everything in this part is **exploratory**, because we had already looked at the 2025–26 test period before we ran these experiments.
+
+## The follow-up question in 30 seconds
+Even if physics does not improve *average* accuracy, maybe it helps during **extreme events** or makes the AI **behave more sensibly**. We tested both. The answers:
+- **Extreme events:** physics did not reliably help.
+- **Sensible behaviour:** physics *can* guarantee it, but only by building it into the model.
+- **What helped most:** training the AI to pay extra attention to rare events.
+
+## New ideas explained simply
+- **Surge:** a sudden rise in PM2.5 (or wet-bulb) over the next 12 or 24 hours that is bigger than 90 % of the rises seen in the training data. These are the "dangerous jumps".
+- **Compound hazard:** a pollution surge and a humid-heat surge at the same time.
+- **Missed event / false alarm:** a surge happened but we did not warn (missed); we warned but nothing happened (false alarm). A good warning system keeps both low.
+- **Three levels of physics guidance:**
+  1. **Physics features (soft):** we give the AI extra inputs computed from physics formulas.
+  2. **Monotone constraints:** we force the AI to respect a direction, for example "more ventilation can never increase PM2.5, all else equal".
+  3. **Hard constraints:** the physics rule is built into the model's structure. For wet-bulb, the AI predicts temperature and dew point, then a formula computes wet-bulb. It *cannot* break the rule Td ≤ Tw ≤ T.
+- **Physical consistency test:** a "what-if" experiment. We add 5 mm/h of rain (or stronger wind, a deeper mixing layer, a stronger inversion) to the past few hours, rebuild all the inputs, and ask the AI again. If the forecast moves the "wrong" way, that is a violation.
+- **Zero by construction:** if a rule is built into the model, it *must* score 0 % violations. That tells us how the model was built. It does not show the model forecasts better.
+- **Extreme-weighted training:** during training, mistakes on high-pollution hours count 5× more, so the AI pays more attention to rare events.
+
+## Our numbers at a glance (Jakarta | Karawang)
+- **Average 12-h PM2.5 error:** conventional 13.8 | 20.0. Physics models 13.7–13.8 | 19.7–19.8. This is a tie.
+- **12-h PM2.5 surges missed:**
+  - Conventional: 98.9 % | 46.5 %.
+  - Physics features: 98.7 % | 50.4 %.
+  - Hard constraints: 96.6 % | 50.4 %.
+  - Mixed by site.
+- **Extreme-weighted training:** cuts Jakarta's missed surges from about 99 % to about 83 %. This is bigger than any physics effect.
+- **24-h wet-bulb surges missed:** conventional 86.2 % | 85.9 %; hard physics 80.5 % | 77.7 %. Better, but with about twice as many false alarms.
+- **Compound pollution + heat events (24 h):** missed 94.6–100 % by every model.
+- **Rain what-if test, forecasts going the wrong way:** conventional ≈5.5 %, physics features ≈15.5 %, monotone ≈12 %, hard 0 % (by construction).
+
+## How to present this confidently
+- "We asked whether physics makes AI more reliable during extremes, and we tested it fairly. Same data, same training budget, same test hours, and leakage checks."
+- "Our honest answer is: not in this dataset. Physics guaranteed sensible behaviour, but it did not by itself catch more pollution surges. Training on rare events mattered more."
+- "We also discovered *why*. The pollution data comes from a model (CAMS) that uses different rain than our weather data, so in our data pollution does not drop after rain. An AI that learns from data cannot be expected to follow a rule the data does not show."
+
+## Likely judges' questions (part 2)
+1. **Your physics model has 0 % violations. Isn't that better?** It is 0 % *by construction*: we built the rule into the model, so it cannot break it. It shows the model obeys our rules, not that it forecasts better. Its accuracy was about the same.
+2. **So did physics help or not?** For average accuracy, no. For PM2.5 extremes, a little in Jakarta and worse in Karawang, so not reliably. For wet-bulb surges at 24 h, the hard-physics model caught more surges but raised more false alarms.
+3. **Why did physics-feature models fail the rain test more often?** The training data does not show PM2.5 falling after rain. CAMS PM2.5 uses its own rain, while our models see ERA5 rain. The AI learned the data, not the textbook.
+4. **Isn't forcing "more rain = less PM2.5" scientifically wrong?** Sometimes it is. Research shows light rain can raise PM2.5 and wind can bring pollution from upwind. Our hard-constrained PM2.5 model uses such universal rules, and we list that as a limitation.
+5. **Why can't any model predict compound events?** They are rare (about 100 in two years at 24 h, and only 1 at 12 h), and both surges must be predicted at the same time. The models already miss most single surges.
+6. **What is a false alarm ratio of 60 %?** Six out of ten warnings were not followed by a surge. Fewer misses usually means more false alarms; it is a trade-off.
+7. **Are these results final?** They are exploratory, because we had already seen the test period. Confirming them needs new sites or new years. We prepared data for Cilegon and Bogor and US Embassy sensors but have not run them.
+8. **What should future work do?** Validate against ground sensors, test on independent sites and years, use physics constraints only where science supports them, and combine physics with extreme-focused training.
+
+## Things NEVER to claim (part 2)
+- Physics-guided AI predicts extremes better.
+- 0 % violations means a better forecast.
+- Rain cleans the air in our data.
+- We can warn of heatwaves or compound events.
+- The V2/V3 results are confirmed or final.
