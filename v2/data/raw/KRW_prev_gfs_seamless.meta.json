@@ -1,0 +1,86 @@
+{
+ "file": "KRW_prev_gfs_seamless.csv",
+ "product": "prev",
+ "endpoint": "https://previous-runs-api.open-meteo.com/v1/forecast",
+ "params": {
+  "latitude": -6.29,
+  "longitude": 107.25,
+  "elevation": 15,
+  "models": "gfs_seamless",
+  "hourly": "precipitation,precipitation_previous_day1,precipitation_previous_day2,precipitation_previous_day3,temperature_2m,temperature_2m_previous_day1,temperature_2m_previous_day2,temperature_2m_previous_day3,relative_humidity_2m,relative_humidity_2m_previous_day1,relative_humidity_2m_previous_day2,relative_humidity_2m_previous_day3,wind_speed_10m,wind_speed_10m_previous_day1,wind_speed_10m_previous_day2,wind_speed_10m_previous_day3,wind_direction_10m,wind_direction_10m_previous_day1,wind_direction_10m_previous_day2,wind_direction_10m_previous_day3,cloud_cover,cloud_cover_previous_day1,cloud_cover_previous_day2,cloud_cover_previous_day3,surface_pressure,surface_pressure_previous_day1,surface_pressure_previous_day2,surface_pressure_previous_day3,pressure_msl,pressure_msl_previous_day1,pressure_msl_previous_day2,pressure_msl_previous_day3,boundary_layer_height,boundary_layer_height_previous_day1,boundary_layer_height_previous_day2,boundary_layer_height_previous_day3"
+ },
+ "period_requested": [
+  "2024-01-01",
+  "2026-12-12"
+ ],
+ "rows": 25848,
+ "sha256": "d9fb453175a010b56d53667aa90cb110f65be4de580a75a2232af960b1560850",
+ "chunks": [
+  {
+   "url": "https://previous-runs-api.open-meteo.com/v1/forecast?latitude=-6.29&longitude=107.25&elevation=15&models=gfs_seamless&hourly=precipitation%2Cprecipitation_previous_day1%2Cprecipitation_previous_day2%2Cprecipitation_previous_day3%2Ctemperature_2m%2Ctemperature_2m_previous_day1%2Ctemperature_2m_previous_day2%2Ctemperature_2m_previous_day3%2Crelative_humidity_2m%2Crelative_humidity_2m_previous_day1%2Crelative_humidity_2m_previous_day2%2Crelative_humidity_2m_previous_day3%2Cwind_speed_10m%2Cwind_speed_10m_previous_day1%2Cwind_speed_10m_previous_day2%2Cwind_speed_10m_previous_day3%2Cwind_direction_10m%2Cwind_direction_10m_previous_day1%2Cwind_direction_10m_previous_day2%2Cwind_direction_10m_previous_day3%2Ccloud_cover%2Ccloud_cover_previous_day1%2Ccloud_cover_previous_day2%2Ccloud_cover_previous_day3%2Csurface_pressure%2Csurface_pressure_previous_day1%2Csurface_pressure_previous_day2%2Csurface_pressure_previous_day3%2Cpressure_msl%2Cpressure_msl_previous_day1%2Cpressure_msl_previous_day2%2Cpressure_msl_previous_day3%2Cboundary_layer_height%2Cboundary_layer_height_previous_day1%2Cboundary_layer_height_previous_day2%2Cboundary_layer_height_previous_day3&start_date=2024-01-01&end_date=2024-12-31&timezone=Asia%2FBangkok",
+   "start": "2024-01-01",
+   "end": "2024-12-31",
+   "retrieved_utc": "2026-12-13T11:17:29+00:00",
+   "lat": -6.2674866,
+   "lon": 107.22656,
+   "elevation": 15.0
+  },
+  {
+   "url": "https://previous-runs-api.open-meteo.com/v1/forecast?latitude=-6.29&longitude=107.25&elevation=15&models=gfs_seamless&hourly=precipitation%2Cprecipitation_previous_day1%2Cprecipitation_previous_day2%2Cprecipitation_previous_day3%2Ctemperature_2m%2Ctemperature_2m_previous_day1%2Ctemperature_2m_previous_day2%2Ctemperature_2m_previous_day3%2Crelative_humidity_2m%2Crelative_humidity_2m_previous_day1%2Crelative_humidity_2m_previous_day2%2Crelative_humidity_2m_previous_day3%2Cwind_speed_10m%2Cwind_speed_10m_previous_day1%2Cwind_speed_10m_previous_day2%2Cwind_speed_10m_previous_day3%2Cwind_direction_10m%2Cwind_direction_10m_previous_day1%2Cwind_direction_10m_previous_day2%2Cwind_direction_10m_previous_day3%2Ccloud_cover%2Ccloud_cover_previous_day1%2Ccloud_cover_previous_day2%2Ccloud_cover_previous_day3%2Csurface_pressure%2Csurface_pressure_previous_day1%2Csurface_pressure_previous_day2%2Csurface_pressure_previous_day3%2Cpressure_msl%2Cpressure_msl_previous_day1%2Cpressure_msl_previous_day2%2Cpressure_msl_previous_day3%2Cboundary_layer_height%2Cboundary_layer_height_previous_day1%2Cboundary_layer_height_previous_day2%2Cboundary_layer_height_previous_day3&start_date=2025-01-01&end_date=2025-12-31&timezone=Asia%2FBangkok",
+   "start": "2025-01-01",
+   "end": "2025-12-31",
+   "retrieved_utc": "2026-12-13T11:17:37+00:00",
+   "lat": -6.2674866,
+   "lon": 107.22656,
+   "elevation": 15.0
+  },
+  {
+   "url": "https://previous-runs-api.open-meteo.com/v1/forecast?latitude=-6.29&longitude=107.25&elevation=15&models=gfs_seamless&hourly=precipitation%2Cprecipitation_previous_day1%2Cprecipitation_previous_day2%2Cprecipitation_previous_day3%2Ctemperature_2m%2Ctemperature_2m_previous_day1%2Ctemperature_2m_previous_day2%2Ctemperature_2m_previous_day3%2Crelative_humidity_2m%2Crelative_humidity_2m_previous_day1%2Crelative_humidity_2m_previous_day2%2Crelative_humidity_2m_previous_day3%2Cwind_speed_10m%2Cwind_speed_10m_previous_day1%2Cwind_speed_10m_previous_day2%2Cwind_speed_10m_previous_day3%2Cwind_direction_10m%2Cwind_direction_10m_previous_day1%2Cwind_direction_10m_previous_day2%2Cwind_direction_10m_previous_day3%2Ccloud_cover%2Ccloud_cover_previous_day1%2Ccloud_cover_previous_day2%2Ccloud_cover_previous_day3%2Csurface_pressure%2Csurface_pressure_previous_day1%2Csurface_pressure_previous_day2%2Csurface_pressure_previous_day3%2Cpressure_msl%2Cpressure_msl_previous_day1%2Cpressure_msl_previous_day2%2Cpressure_msl_previous_day3%2Cboundary_layer_height%2Cboundary_layer_height_previous_day1%2Cboundary_layer_height_previous_day2%2Cboundary_layer_height_previous_day3&start_date=2026-01-01&end_date=2026-12-12&timezone=Asia%2FBangkok",
+   "start": "2026-01-01",
+   "end": "2026-12-12",
+   "retrieved_utc": "2026-12-13T11:17:43+00:00",
+   "lat": -6.2674866,
+   "lon": 107.22656,
+   "elevation": 15.0
+  }
+ ],
+ "units": {
+  "time": "iso8601",
+  "precipitation": "mm",
+  "precipitation_previous_day1": "mm",
+  "precipitation_previous_day2": "mm",
+  "precipitation_previous_day3": "mm",
+  "temperature_2m": "\u00b0C",
+  "temperature_2m_previous_day1": "\u00b0C",
+  "temperature_2m_previous_day2": "\u00b0C",
+  "temperature_2m_previous_day3": "\u00b0C",
+  "relative_humidity_2m": "%",
+  "relative_humidity_2m_previous_day1": "%",
+  "relative_humidity_2m_previous_day2": "%",
+  "relative_humidity_2m_previous_day3": "%",
+  "wind_speed_10m": "km/h",
+  "wind_speed_10m_previous_day1": "km/h",
+  "wind_speed_10m_previous_day2": "km/h",
+  "wind_speed_10m_previous_day3": "km/h",
+  "wind_direction_10m": "\u00b0",
+  "wind_direction_10m_previous_day1": "\u00b0",
+  "wind_direction_10m_previous_day2": "\u00b0",
+  "wind_direction_10m_previous_day3": "\u00b0",
+  "cloud_cover": "%",
+  "cloud_cover_previous_day1": "%",
+  "cloud_cover_previous_day2": "%",
+  "cloud_cover_previous_day3": "%",
+  "surface_pressure": "hPa",
+  "surface_pressure_previous_day1": "hPa",
+  "surface_pressure_previous_day2": "hPa",
+  "surface_pressure_previous_day3": "hPa",
+  "pressure_msl": "hPa",
+  "pressure_msl_previous_day1": "hPa",
+  "pressure_msl_previous_day2": "hPa",
+  "pressure_msl_previous_day3": "hPa",
+  "boundary_layer_height": "m",
+  "boundary_layer_height_previous_day1": "m",
+  "boundary_layer_height_previous_day2": "m",
+  "boundary_layer_height_previous_day3": "m"
+ }
+}

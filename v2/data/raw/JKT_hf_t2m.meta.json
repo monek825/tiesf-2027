@@ -1,0 +1,19 @@
+{
+ "file": "v2/data/raw/JKT_hf_t2m.csv",
+ "product": "historical-forecast-api best_match (same product as *_plevels)",
+ "params": {
+  "latitude": -6.15,
+  "longitude": 106.84,
+  "elevation": 10,
+  "hourly": "temperature_2m,relative_humidity_2m",
+  "timezone": "Asia/Bangkok"
+ },
+ "period": [
+  "2023-12-12",
+  "2026-12-12"
+ ],
+ "rows": 26328,
+ "retrieved": "2026-12-13T18:28:21",
+ "sha256": "8af534f31e095dbea1de2d05dca03bb12b0a8e4f23902dd3618b2491274c47a7",
+ "fetched_by": "lead"
+}

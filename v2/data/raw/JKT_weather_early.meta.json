@@ -1,0 +1,66 @@
+{
+ "file": "JKT_weather_early.csv",
+ "product": "weather",
+ "endpoint": "https://archive-api.open-meteo.com/v1/archive",
+ "params": {
+  "latitude": -6.15,
+  "longitude": 106.84,
+  "hourly": "temperature_2m,dew_point_2m,relative_humidity_2m,precipitation,rain,surface_pressure,pressure_msl,cloud_cover,cloud_cover_low,shortwave_radiation,wind_speed_10m,wind_direction_10m,wind_speed_100m,wind_direction_100m,wind_gusts_10m,boundary_layer_height,soil_temperature_0_to_7cm,soil_temperature_7_to_28cm,soil_moisture_0_to_7cm,soil_moisture_7_to_28cm,et0_fao_evapotranspiration,vapour_pressure_deficit,wet_bulb_temperature_2m,sensible_heat_flux,latent_heat_flux,total_column_integrated_water_vapour",
+  "elevation": 10
+ },
+ "period_requested": [
+  "2022-08-01",
+  "2023-12-11"
+ ],
+ "rows": 11952,
+ "sha256": "c67feda3d3be7c756c39f4cc88f1d195de953fdc4423dc8622c162d0e0a08b7f",
+ "chunks": [
+  {
+   "url": "https://archive-api.open-meteo.com/v1/archive?latitude=-6.15&longitude=106.84&hourly=temperature_2m%2Cdew_point_2m%2Crelative_humidity_2m%2Cprecipitation%2Crain%2Csurface_pressure%2Cpressure_msl%2Ccloud_cover%2Ccloud_cover_low%2Cshortwave_radiation%2Cwind_speed_10m%2Cwind_direction_10m%2Cwind_speed_100m%2Cwind_direction_100m%2Cwind_gusts_10m%2Cboundary_layer_height%2Csoil_temperature_0_to_7cm%2Csoil_temperature_7_to_28cm%2Csoil_moisture_0_to_7cm%2Csoil_moisture_7_to_28cm%2Cet0_fao_evapotranspiration%2Cvapour_pressure_deficit%2Cwet_bulb_temperature_2m%2Csensible_heat_flux%2Clatent_heat_flux%2Ctotal_column_integrated_water_vapour&elevation=10&start_date=2022-08-01&end_date=2022-12-31&timezone=Asia%2FBangkok",
+   "start": "2022-08-01",
+   "end": "2022-12-31",
+   "retrieved_utc": "2026-12-13T10:55:40+00:00",
+   "lat": -6.151142,
+   "lon": 106.8421,
+   "elevation": 10.0
+  },
+  {
+   "url": "https://archive-api.open-meteo.com/v1/archive?latitude=-6.15&longitude=106.84&hourly=temperature_2m%2Cdew_point_2m%2Crelative_humidity_2m%2Cprecipitation%2Crain%2Csurface_pressure%2Cpressure_msl%2Ccloud_cover%2Ccloud_cover_low%2Cshortwave_radiation%2Cwind_speed_10m%2Cwind_direction_10m%2Cwind_speed_100m%2Cwind_direction_100m%2Cwind_gusts_10m%2Cboundary_layer_height%2Csoil_temperature_0_to_7cm%2Csoil_temperature_7_to_28cm%2Csoil_moisture_0_to_7cm%2Csoil_moisture_7_to_28cm%2Cet0_fao_evapotranspiration%2Cvapour_pressure_deficit%2Cwet_bulb_temperature_2m%2Csensible_heat_flux%2Clatent_heat_flux%2Ctotal_column_integrated_water_vapour&elevation=10&start_date=2023-01-01&end_date=2023-12-11&timezone=Asia%2FBangkok",
+   "start": "2023-01-01",
+   "end": "2023-12-11",
+   "retrieved_utc": "2026-12-13T10:55:46+00:00",
+   "lat": -6.151142,
+   "lon": 106.8421,
+   "elevation": 10.0
+  }
+ ],
+ "units": {
+  "time": "iso8601",
+  "temperature_2m": "\u00b0C",
+  "dew_point_2m": "\u00b0C",
+  "relative_humidity_2m": "%",
+  "precipitation": "mm",
+  "rain": "mm",
+  "surface_pressure": "hPa",
+  "pressure_msl": "hPa",
+  "cloud_cover": "%",
+  "cloud_cover_low": "%",
+  "shortwave_radiation": "W/m\u00b2",
+  "wind_speed_10m": "km/h",
+  "wind_direction_10m": "\u00b0",
+  "wind_speed_100m": "km/h",
+  "wind_direction_100m": "\u00b0",
+  "wind_gusts_10m": "km/h",
+  "boundary_layer_height": "m",
+  "soil_temperature_0_to_7cm": "\u00b0C",
+  "soil_temperature_7_to_28cm": "\u00b0C",
+  "soil_moisture_0_to_7cm": "m\u00b3/m\u00b3",
+  "soil_moisture_7_to_28cm": "m\u00b3/m\u00b3",
+  "et0_fao_evapotranspiration": "mm",
+  "vapour_pressure_deficit": "kPa",
+  "wet_bulb_temperature_2m": "\u00b0C",
+  "sensible_heat_flux": "undefined",
+  "latent_heat_flux": "undefined",
+  "total_column_integrated_water_vapour": "kg/m\u00b2"
+ }
+}

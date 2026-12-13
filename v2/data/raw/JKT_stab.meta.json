@@ -1,0 +1,76 @@
+{
+ "file": "JKT_stab.csv",
+ "product": "stab",
+ "endpoint": "https://historical-forecast-api.open-meteo.com/v1/forecast",
+ "params": {
+  "latitude": -6.15,
+  "longitude": 106.84,
+  "hourly": "temperature_1000hPa,temperature_925hPa,temperature_850hPa,temperature_700hPa,geopotential_height_1000hPa,geopotential_height_925hPa,geopotential_height_850hPa,wind_speed_850hPa,wind_direction_850hPa,relative_humidity_850hPa,boundary_layer_height,cape,lifted_index,convective_inhibition,freezing_level_height,sensible_heat_flux,latent_heat_flux,total_column_integrated_water_vapour",
+  "elevation": 10
+ },
+ "period_requested": [
+  "2023-12-12",
+  "2026-12-12"
+ ],
+ "rows": 26328,
+ "sha256": "8e0c11f3ba4cb05961eb00c09259ff8095ebfc60d3ede956ca5fafcab4a37fe6",
+ "chunks": [
+  {
+   "url": "https://historical-forecast-api.open-meteo.com/v1/forecast?latitude=-6.15&longitude=106.84&hourly=temperature_1000hPa%2Ctemperature_925hPa%2Ctemperature_850hPa%2Ctemperature_700hPa%2Cgeopotential_height_1000hPa%2Cgeopotential_height_925hPa%2Cgeopotential_height_850hPa%2Cwind_speed_850hPa%2Cwind_direction_850hPa%2Crelative_humidity_850hPa%2Cboundary_layer_height%2Ccape%2Clifted_index%2Cconvective_inhibition%2Cfreezing_level_height%2Csensible_heat_flux%2Clatent_heat_flux%2Ctotal_column_integrated_water_vapour&elevation=10&start_date=2023-12-12&end_date=2023-12-31&timezone=Asia%2FBangkok",
+   "start": "2023-12-12",
+   "end": "2023-12-31",
+   "retrieved_utc": "2026-12-13T11:06:10+00:00",
+   "lat": -6.151142,
+   "lon": 106.8421,
+   "elevation": 10.0
+  },
+  {
+   "url": "https://historical-forecast-api.open-meteo.com/v1/forecast?latitude=-6.15&longitude=106.84&hourly=temperature_1000hPa%2Ctemperature_925hPa%2Ctemperature_850hPa%2Ctemperature_700hPa%2Cgeopotential_height_1000hPa%2Cgeopotential_height_925hPa%2Cgeopotential_height_850hPa%2Cwind_speed_850hPa%2Cwind_direction_850hPa%2Crelative_humidity_850hPa%2Cboundary_layer_height%2Ccape%2Clifted_index%2Cconvective_inhibition%2Cfreezing_level_height%2Csensible_heat_flux%2Clatent_heat_flux%2Ctotal_column_integrated_water_vapour&elevation=10&start_date=2024-01-01&end_date=2024-12-31&timezone=Asia%2FBangkok",
+   "start": "2024-01-01",
+   "end": "2024-12-31",
+   "retrieved_utc": "2026-12-13T11:07:00+00:00",
+   "lat": -6.151142,
+   "lon": 106.8421,
+   "elevation": 10.0
+  },
+  {
+   "url": "https://historical-forecast-api.open-meteo.com/v1/forecast?latitude=-6.15&longitude=106.84&hourly=temperature_1000hPa%2Ctemperature_925hPa%2Ctemperature_850hPa%2Ctemperature_700hPa%2Cgeopotential_height_1000hPa%2Cgeopotential_height_925hPa%2Cgeopotential_height_850hPa%2Cwind_speed_850hPa%2Cwind_direction_850hPa%2Crelative_humidity_850hPa%2Cboundary_layer_height%2Ccape%2Clifted_index%2Cconvective_inhibition%2Cfreezing_level_height%2Csensible_heat_flux%2Clatent_heat_flux%2Ctotal_column_integrated_water_vapour&elevation=10&start_date=2025-01-01&end_date=2025-12-31&timezone=Asia%2FBangkok",
+   "start": "2025-01-01",
+   "end": "2025-12-31",
+   "retrieved_utc": "2026-12-13T11:09:30+00:00",
+   "lat": -6.151142,
+   "lon": 106.8421,
+   "elevation": 10.0
+  },
+  {
+   "url": "https://historical-forecast-api.open-meteo.com/v1/forecast?latitude=-6.15&longitude=106.84&hourly=temperature_1000hPa%2Ctemperature_925hPa%2Ctemperature_850hPa%2Ctemperature_700hPa%2Cgeopotential_height_1000hPa%2Cgeopotential_height_925hPa%2Cgeopotential_height_850hPa%2Cwind_speed_850hPa%2Cwind_direction_850hPa%2Crelative_humidity_850hPa%2Cboundary_layer_height%2Ccape%2Clifted_index%2Cconvective_inhibition%2Cfreezing_level_height%2Csensible_heat_flux%2Clatent_heat_flux%2Ctotal_column_integrated_water_vapour&elevation=10&start_date=2026-01-01&end_date=2026-12-12&timezone=Asia%2FBangkok",
+   "start": "2026-01-01",
+   "end": "2026-12-12",
+   "retrieved_utc": "2026-12-13T11:09:50+00:00",
+   "lat": -6.151142,
+   "lon": 106.8421,
+   "elevation": 10.0
+  }
+ ],
+ "units": {
+  "time": "iso8601",
+  "temperature_1000hPa": "\u00b0C",
+  "temperature_925hPa": "\u00b0C",
+  "temperature_850hPa": "\u00b0C",
+  "temperature_700hPa": "\u00b0C",
+  "geopotential_height_1000hPa": "m",
+  "geopotential_height_925hPa": "m",
+  "geopotential_height_850hPa": "m",
+  "wind_speed_850hPa": "km/h",
+  "wind_direction_850hPa": "\u00b0",
+  "relative_humidity_850hPa": "%",
+  "boundary_layer_height": "m",
+  "cape": "J/kg",
+  "lifted_index": "",
+  "convective_inhibition": "J/kg",
+  "freezing_level_height": "m",
+  "sensible_heat_flux": "W/m\u00b2",
+  "latent_heat_flux": "W/m\u00b2",
+  "total_column_integrated_water_vapour": "kg/m\u00b2"
+ }
+}

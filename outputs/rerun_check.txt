@@ -1,0 +1,11 @@
+Reproducibility re-run check
+Date: 2026-12-13
+Command: bash run.sh (from project root; exit code 0)
+Tests: 12 passed, 0 failed (pytest -q tests, 2.78 s)
+Pipeline + evaluate + figures: completed without errors
+Total runtime: about 5.0 minutes (302 s) on this machine
+Compared: outputs/metrics.csv before vs after the re-run (16 rows x 8 columns, same columns)
+Non-numeric columns identical: yes
+Numeric columns identical within 1e-9: yes
+Max absolute difference: 3.6e-15 (floating-point rounding only)
+Conclusion: the pipeline is reproducible (seed 42).

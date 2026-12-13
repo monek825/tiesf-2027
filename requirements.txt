@@ -1,0 +1,10 @@
+pandas==3.1.2
+numpy
+scikit-learn==1.10.0
+xgboost==3.4.1
+shap==0.54.1
+matplotlib
+pytest
+holidays
+requests
+joblib

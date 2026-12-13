@@ -1,0 +1,28 @@
+# Environments / caches
+.venv/
+venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+.ipynb_checkpoints/
+.DS_Store
+.claude/
+
+# Credentials (none used; guard anyway)
+.env
+*.key
+*secret*
+*token*
+
+# Private conversations / personal info
+docs/whatsapp_export/
+*_chat*.txt
+
+# Third-party copyrighted documents (cite, do not redistribute) — see REFERENCES note in NEXT_STEPS.md
+*.pdf
+
+# Regenerable large artefacts
+data/processed/
+v2/data/processed/
+v2/outputs/extreme/models/*.joblib
+v2/outputs/extreme/predictions.csv

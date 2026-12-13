@@ -1,0 +1,17 @@
+17:59:35 == P0aq
+17:59:54 wrote JKT_aq 26328 rows
+18:00:14 wrote KRW_aq 26328 rows
+18:00:32 wrote JKTringN_aq 26328 rows
+18:02:07   net error ReadTimeout retry 0
+18:02:32 wrote JKTringE_aq 26328 rows
+18:02:51 wrote JKTringS_aq 26328 rows
+18:03:10 wrote JKTringW_aq 26328 rows
+18:03:28 wrote KRWringN_aq 26328 rows
+18:03:48 wrote KRWringE_aq 26328 rows
+18:05:32   net error ReadTimeout retry 0
+18:05:47 wrote KRWringS_aq 26328 rows
+18:06:06 wrote KRWringW_aq 26328 rows
+18:06:06 == P0stab
+18:08:33   net error ReadTimeout retry 0
+18:09:54 wrote JKT_stab 26328 rows
+18:10:29 wrote KRW_stab 26328 rows

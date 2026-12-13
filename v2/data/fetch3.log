@@ -1,0 +1,45 @@
+18:10:36 == P1prev
+18:12:06 wrote JKT_prev_best_match 25848 rows
+18:13:44   net error ReadTimeout retry 0
+18:14:12 wrote JKT_prev_ecmwf_ifs025 25848 rows
+18:14:33 wrote JKT_prev_gfs_seamless 25848 rows
+18:15:29 wrote KRW_prev_best_match 25848 rows
+18:16:59   net error ReadTimeout retry 0
+18:17:26 wrote KRW_prev_ecmwf_ifs025 25848 rows
+18:17:47 wrote KRW_prev_gfs_seamless 25848 rows
+18:17:47 == P0aq
+18:17:47 skip JKT_aq
+18:17:57 wrote JKT_aq_early 11952 rows
+18:17:57 skip KRW_aq
+18:18:07 wrote KRW_aq_early 11952 rows
+18:18:26 wrote CLG_aq 26328 rows
+18:18:36 wrote CLG_aq_early 11952 rows
+18:18:55 wrote BGR_aq 26328 rows
+18:19:05 wrote BGR_aq_early 11952 rows
+18:19:05 skip JKTringN_aq
+18:20:35   net error ReadTimeout retry 0
+18:20:54 wrote JKTringN_aq_early 11952 rows
+18:20:54 skip JKTringE_aq
+18:21:04 wrote JKTringE_aq_early 11952 rows
+18:21:04 skip JKTringS_aq
+18:21:13 wrote JKTringS_aq_early 11952 rows
+18:21:13 skip JKTringW_aq
+18:21:22 wrote JKTringW_aq_early 11952 rows
+18:21:22 skip KRWringN_aq
+18:21:31 wrote KRWringN_aq_early 11952 rows
+18:21:31 skip KRWringE_aq
+18:21:41 wrote KRWringE_aq_early 11952 rows
+18:21:41 skip KRWringS_aq
+18:21:50 wrote KRWringS_aq_early 11952 rows
+18:21:50 skip KRWringW_aq
+18:23:25   net error ReadTimeout retry 0
+18:23:41 wrote KRWringW_aq_early 11952 rows
+18:23:41 == P0stab
+18:23:41 skip JKT_stab
+18:24:16 wrote JKT_stab_early 11952 rows
+18:24:16 skip KRW_stab
+18:24:28 wrote KRW_stab_early 11952 rows
+18:25:03 wrote CLG_stab 26328 rows
+18:25:32 wrote CLG_stab_early 11952 rows
+18:26:08 wrote BGR_stab 26328 rows
+18:26:48 wrote BGR_stab_early 11952 rows

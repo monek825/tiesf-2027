@@ -1,0 +1,71 @@
+........                                                                 [100%]
+8 passed in 2.33s
+sha256 open-meteo-6.15S106.84E10m.csv 42770d27bab6989db9a4309b789f604926d347efb7ee0f2511852fd2a5a11fe2
+sha256 open-meteo-6.20S106.80E10m.csv 8878cbb210523b597c74bda297f7afd2ce37b94771d20a294afe3429df9617fc
+sha256 open-meteo-6.29S107.25E15m.csv abdea68bd64e4413847e65a77761e88f07d362bd7aa7381ea5238b497af28b49
+sha256 open-meteo-6.30S107.30E15m.csv fec4d85fb73dc00aa06b144d9418c45944e364726af761679104177c8833d5f5
+JKT pm25 F1: train n=9193 2023-12-12 00:00:00..2024-12-29 00:00:00 (labels<= 2024-12-30 00:00:00) | test n=4344 2025-01-01 00:00:00..2025-06-30 23:00:00 | embargo ok
+   M2_random_forest fit+predict 5.3s
+   M3_xgboost fit+predict 3.6s
+   M4_physics_xgboost fit+predict 3.9s
+JKT pm25 F2: train n=13537 2023-12-12 00:00:00..2025-06-28 00:00:00 (labels<= 2025-06-29 00:00:00) | test n=4416 2025-07-01 00:00:00..2025-12-31 23:00:00 | embargo ok
+   M2_random_forest fit+predict 8.6s
+   M3_xgboost fit+predict 3.8s
+   M4_physics_xgboost fit+predict 4.3s
+JKT pm25 F3: train n=17953 2023-12-12 00:00:00..2025-12-29 00:00:00 (labels<= 2025-12-30 00:00:00) | test n=4344 2026-01-01 00:00:00..2026-06-30 23:00:00 | embargo ok
+   M2_random_forest fit+predict 11.6s
+   M3_xgboost fit+predict 4.2s
+   M4_physics_xgboost fit+predict 4.7s
+JKT pm25 F4: train n=22297 2023-12-12 00:00:00..2026-06-28 00:00:00 (labels<= 2026-06-29 00:00:00) | test n=3936 2026-07-01 00:00:00..2026-12-11 23:00:00 | embargo ok
+   M2_random_forest fit+predict 15.5s
+   M3_xgboost fit+predict 4.5s
+   M4_physics_xgboost fit+predict 5.1s
+JKT wb F1: train n=9193 2023-12-12 00:00:00..2024-12-29 00:00:00 (labels<= 2024-12-30 00:00:00) | test n=4344 2025-01-01 00:00:00..2025-06-30 23:00:00 | embargo ok
+   M2_random_forest fit+predict 5.9s
+   M3_xgboost fit+predict 3.5s
+   M4_physics_xgboost fit+predict 4.0s
+JKT wb F2: train n=13537 2023-12-12 00:00:00..2025-06-28 00:00:00 (labels<= 2025-06-29 00:00:00) | test n=4416 2025-07-01 00:00:00..2025-12-31 23:00:00 | embargo ok
+   M2_random_forest fit+predict 9.0s
+   M3_xgboost fit+predict 3.9s
+   M4_physics_xgboost fit+predict 4.4s
+JKT wb F3: train n=17953 2023-12-12 00:00:00..2025-12-29 00:00:00 (labels<= 2025-12-30 00:00:00) | test n=4344 2026-01-01 00:00:00..2026-06-30 23:00:00 | embargo ok
+   M2_random_forest fit+predict 11.8s
+   M3_xgboost fit+predict 4.3s
+   M4_physics_xgboost fit+predict 4.8s
+JKT wb F4: train n=22297 2023-12-12 00:00:00..2026-06-28 00:00:00 (labels<= 2026-06-29 00:00:00) | test n=3936 2026-07-01 00:00:00..2026-12-11 23:00:00 | embargo ok
+   M2_random_forest fit+predict 14.9s
+   M3_xgboost fit+predict 4.5s
+   M4_physics_xgboost fit+predict 5.3s
+KRW pm25 F1: train n=9193 2023-12-12 00:00:00..2024-12-29 00:00:00 (labels<= 2024-12-30 00:00:00) | test n=4344 2025-01-01 00:00:00..2025-06-30 23:00:00 | embargo ok
+   M2_random_forest fit+predict 7.1s
+   M3_xgboost fit+predict 28.4s
+   M4_physics_xgboost fit+predict 13.5s
+KRW pm25 F2: train n=13537 2023-12-12 00:00:00..2025-06-28 00:00:00 (labels<= 2025-06-29 00:00:00) | test n=4416 2025-07-01 00:00:00..2025-12-31 23:00:00 | embargo ok
+   M2_random_forest fit+predict 16.3s
+   M3_xgboost fit+predict 4.8s
+   M4_physics_xgboost fit+predict 5.8s
+KRW pm25 F3: train n=17953 2023-12-12 00:00:00..2025-12-29 00:00:00 (labels<= 2025-12-30 00:00:00) | test n=4344 2026-01-01 00:00:00..2026-06-30 23:00:00 | embargo ok
+   M2_random_forest fit+predict 14.1s
+   M3_xgboost fit+predict 4.6s
+   M4_physics_xgboost fit+predict 7.1s
+KRW pm25 F4: train n=22297 2023-12-12 00:00:00..2026-06-28 00:00:00 (labels<= 2026-06-29 00:00:00) | test n=3936 2026-07-01 00:00:00..2026-12-11 23:00:00 | embargo ok
+   M2_random_forest fit+predict 22.0s
+   M3_xgboost fit+predict 5.3s
+   M4_physics_xgboost fit+predict 6.6s
+KRW wb F1: train n=9193 2023-12-12 00:00:00..2024-12-29 00:00:00 (labels<= 2024-12-30 00:00:00) | test n=4344 2025-01-01 00:00:00..2025-06-30 23:00:00 | embargo ok
+   M2_random_forest fit+predict 6.5s
+   M3_xgboost fit+predict 4.2s
+   M4_physics_xgboost fit+predict 4.6s
+KRW wb F2: train n=13537 2023-12-12 00:00:00..2025-06-28 00:00:00 (labels<= 2025-06-29 00:00:00) | test n=4416 2025-07-01 00:00:00..2025-12-31 23:00:00 | embargo ok
+   M2_random_forest fit+predict 9.5s
+   M3_xgboost fit+predict 4.6s
+   M4_physics_xgboost fit+predict 5.5s
+KRW wb F3: train n=17953 2023-12-12 00:00:00..2025-12-29 00:00:00 (labels<= 2025-12-30 00:00:00) | test n=4344 2026-01-01 00:00:00..2026-06-30 23:00:00 | embargo ok
+   M2_random_forest fit+predict 12.5s
+   M3_xgboost fit+predict 4.4s
+   M4_physics_xgboost fit+predict 5.3s
+KRW wb F4: train n=22297 2023-12-12 00:00:00..2026-06-28 00:00:00 (labels<= 2026-06-29 00:00:00) | test n=3936 2026-07-01 00:00:00..2026-12-11 23:00:00 | embargo ok
+   M2_random_forest fit+predict 20.2s
+   M3_xgboost fit+predict 9.5s
+   M4_physics_xgboost fit+predict 16.4s
+predictions.csv rows=272640 total runtime 396s

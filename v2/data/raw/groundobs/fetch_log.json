@@ -1,0 +1,86 @@
+[
+ {
+  "url": "https://s3-us-west-1.amazonaws.com/files.airnowtech.org/airnow/EmbassyHistorical/JakartaCentral/2022/JakartaCentral_PM2.5_2022_YTD.csv",
+  "status": 200,
+  "bytes": 919073,
+  "file": "JakartaCentral_PM2.5_2022_YTD.csv",
+  "sha256": "cd357a72b2944dac044981afaf328bd39371056f21a8928b4354be8faf0ad096",
+  "retrieved_utc": "2026-12-13T10:54:20+00:00"
+ },
+ {
+  "url": "https://s3-us-west-1.amazonaws.com/files.airnowtech.org/airnow/EmbassyHistorical/JakartaCentral/2023/JakartaCentral_PM2.5_2023_YTD.csv",
+  "status": 200,
+  "bytes": 957583,
+  "file": "JakartaCentral_PM2.5_2023_YTD.csv",
+  "sha256": "8561dd5807a571f7a24bf8d41f097035744845eed46226744a9946fb9e5bbd55",
+  "retrieved_utc": "2026-12-13T10:54:22+00:00"
+ },
+ {
+  "url": "https://s3-us-west-1.amazonaws.com/files.airnowtech.org/airnow/EmbassyHistorical/JakartaCentral/2024/JakartaCentral_PM2.5_2024_YTD.csv",
+  "status": 200,
+  "bytes": 962602,
+  "file": "JakartaCentral_PM2.5_2024_YTD.csv",
+  "sha256": "1a2b3f2d4ff8c18fbba971eef6cabec2425e55c7775e840ae9eb874a46f2b60a",
+  "retrieved_utc": "2026-12-13T10:54:26+00:00"
+ },
+ {
+  "url": "https://s3-us-west-1.amazonaws.com/files.airnowtech.org/airnow/EmbassyHistorical/JakartaCentral/2025/JakartaCentral_PM2.5_2025_YTD.csv",
+  "status": 200,
+  "bytes": 257568,
+  "file": "JakartaCentral_PM2.5_2025_YTD.csv",
+  "sha256": "e0af8ee129961642d452f279e9929eca9738c970410f52c8cdc10ca0eaf4d1ca",
+  "retrieved_utc": "2026-12-13T10:54:28+00:00"
+ },
+ {
+  "url": "https://s3-us-west-1.amazonaws.com/files.airnowtech.org/airnow/EmbassyHistorical/JakartaCentral/2026/JakartaCentral_PM2.5_2026_YTD.csv",
+  "status": 404,
+  "bytes": 349
+ },
+ {
+  "url": "https://s3-us-west-1.amazonaws.com/files.airnowtech.org/airnow/EmbassyHistorical/JakartaSouth/2022/JakartaSouth_PM2.5_2022_YTD.csv",
+  "status": 200,
+  "bytes": 930773,
+  "file": "JakartaSouth_PM2.5_2022_YTD.csv",
+  "sha256": "f37067a5b024fd93fd7ecccd5cedc03dbcf8be80cb6dfb49a092ba00fb3f8211",
+  "retrieved_utc": "2026-12-13T10:54:32+00:00"
+ },
+ {
+  "url": "https://s3-us-west-1.amazonaws.com/files.airnowtech.org/airnow/EmbassyHistorical/JakartaSouth/2023/JakartaSouth_PM2.5_2023_YTD.csv",
+  "status": 200,
+  "bytes": 720348,
+  "file": "JakartaSouth_PM2.5_2023_YTD.csv",
+  "sha256": "aac49e5f4c4820ce96ade58fddf202564fee41c6631a3f7a07e3cc6f61ea50e4",
+  "retrieved_utc": "2026-12-13T10:54:35+00:00"
+ },
+ {
+  "url": "https://s3-us-west-1.amazonaws.com/files.airnowtech.org/airnow/EmbassyHistorical/JakartaSouth/2024/JakartaSouth_PM2.5_2024_YTD.csv",
+  "status": 200,
+  "bytes": 937453,
+  "file": "JakartaSouth_PM2.5_2024_YTD.csv",
+  "sha256": "0aa39f9add25eb7ea5ab47688663b9933cd944089973f77cc1ac1cd6d0b052ad",
+  "retrieved_utc": "2026-12-13T10:54:38+00:00"
+ },
+ {
+  "url": "https://s3-us-west-1.amazonaws.com/files.airnowtech.org/airnow/EmbassyHistorical/JakartaSouth/2025/JakartaSouth_PM2.5_2025_YTD.csv",
+  "status": 200,
+  "bytes": 813335,
+  "file": "JakartaSouth_PM2.5_2025_YTD.csv",
+  "sha256": "d10544072d8b5a579d2fec92637e16e8ee3d0456acfb57365447d6e9d11b59ef",
+  "retrieved_utc": "2026-12-13T10:54:41+00:00"
+ },
+ {
+  "url": "https://s3-us-west-1.amazonaws.com/files.airnowtech.org/airnow/EmbassyHistorical/JakartaSouth/2026/JakartaSouth_PM2.5_2026_YTD.csv",
+  "status": 404,
+  "bytes": 377
+ },
+ {
+  "check": "openaq_v3",
+  "url": "https://api.openaq.org/v3/locations?limit=1",
+  "status": "401"
+ },
+ {
+  "check": "dosairnowdata_org",
+  "url": "https://dosairnowdata.org/dos/historical/Jakarta/",
+  "status": "ConnectionError"
+ }
+]

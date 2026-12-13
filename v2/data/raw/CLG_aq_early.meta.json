@@ -1,0 +1,50 @@
+{
+ "file": "CLG_aq_early.csv",
+ "product": "aq",
+ "endpoint": "https://air-quality-api.open-meteo.com/v1/air-quality",
+ "params": {
+  "latitude": -6.02,
+  "longitude": 106.05,
+  "hourly": "pm2_5,pm10,carbon_monoxide,nitrogen_dioxide,nitrogen_monoxide,sulphur_dioxide,ozone,ammonia,aerosol_optical_depth,dust,uv_index"
+ },
+ "period_requested": [
+  "2022-08-01",
+  "2023-12-11"
+ ],
+ "rows": 11952,
+ "sha256": "39e49f8cfded998e0a3322cef55d94d4ec47271b171e4e7398bad28e42c2c25e",
+ "chunks": [
+  {
+   "url": "https://air-quality-api.open-meteo.com/v1/air-quality?latitude=-6.02&longitude=106.05&hourly=pm2_5%2Cpm10%2Ccarbon_monoxide%2Cnitrogen_dioxide%2Cnitrogen_monoxide%2Csulphur_dioxide%2Cozone%2Cammonia%2Caerosol_optical_depth%2Cdust%2Cuv_index&start_date=2022-08-01&end_date=2022-12-31&timezone=Asia%2FBangkok",
+   "start": "2022-08-01",
+   "end": "2022-12-31",
+   "retrieved_utc": "2026-12-13T11:18:28+00:00",
+   "lat": -6.0,
+   "lon": 106.0,
+   "elevation": 20.0
+  },
+  {
+   "url": "https://air-quality-api.open-meteo.com/v1/air-quality?latitude=-6.02&longitude=106.05&hourly=pm2_5%2Cpm10%2Ccarbon_monoxide%2Cnitrogen_dioxide%2Cnitrogen_monoxide%2Csulphur_dioxide%2Cozone%2Cammonia%2Caerosol_optical_depth%2Cdust%2Cuv_index&start_date=2023-01-01&end_date=2023-12-11&timezone=Asia%2FBangkok",
+   "start": "2023-01-01",
+   "end": "2023-12-11",
+   "retrieved_utc": "2026-12-13T11:18:33+00:00",
+   "lat": -6.0,
+   "lon": 106.0,
+   "elevation": 20.0
+  }
+ ],
+ "units": {
+  "time": "iso8601",
+  "pm2_5": "\u03bcg/m\u00b3",
+  "pm10": "\u03bcg/m\u00b3",
+  "carbon_monoxide": "\u03bcg/m\u00b3",
+  "nitrogen_dioxide": "\u03bcg/m\u00b3",
+  "nitrogen_monoxide": "\u03bcg/m\u00b3",
+  "sulphur_dioxide": "\u03bcg/m\u00b3",
+  "ozone": "\u03bcg/m\u00b3",
+  "ammonia": "\u03bcg/m\u00b3",
+  "aerosol_optical_depth": "",
+  "dust": "\u03bcg/m\u00b3",
+  "uv_index": ""
+ }
+}

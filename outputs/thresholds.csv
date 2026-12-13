@@ -1,0 +1,7 @@
+location,target,threshold_name,value,units,n_ref,source
+JKT,pm25,fixed_55.5,55.5,µg/m³,9240,ISPU/EPA unhealthy 24-h breakpoint applied hourly (proxy)
+JKT,pm25,P95,103.8,µg/m³,9240,"P95 of reference target series, target_time 2023-12-12..2024-12-31"
+JKT,wb,P95,26.3,°C,9240,"P95 of reference target series, target_time 2023-12-12..2024-12-31"
+KRW,pm25,fixed_55.5,55.5,µg/m³,9240,ISPU/EPA unhealthy 24-h breakpoint applied hourly (proxy)
+KRW,pm25,P95,95.2,µg/m³,9240,"P95 of reference target series, target_time 2023-12-12..2024-12-31"
+KRW,wb,P95,26.3,°C,9240,"P95 of reference target series, target_time 2023-12-12..2024-12-31"

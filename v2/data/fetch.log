@@ -1,0 +1,10 @@
+17:54:18 == P1obs
+17:55:13 == P0weather
+17:55:38 wrote JKT_weather 26328 rows
+17:55:49 wrote JKT_weather_early 11952 rows
+17:56:12 wrote KRW_weather 26328 rows
+17:56:23 wrote KRW_weather_early 11952 rows
+17:58:05   net error ReadTimeout retry 0
+17:58:28 wrote CLG_weather 26328 rows
+17:58:40 wrote CLG_weather_early 11952 rows
+17:59:04 wrote BGR_weather 26328 rows

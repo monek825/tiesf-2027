@@ -1,0 +1,63 @@
+{
+ "file": "KRWringS_aq.csv",
+ "product": "aq",
+ "endpoint": "https://air-quality-api.open-meteo.com/v1/air-quality",
+ "params": {
+  "latitude": -6.8,
+  "longitude": 107.3,
+  "hourly": "pm2_5,carbon_monoxide,nitrogen_dioxide,sulphur_dioxide,aerosol_optical_depth,dust"
+ },
+ "period_requested": [
+  "2023-12-12",
+  "2026-12-12"
+ ],
+ "rows": 26328,
+ "sha256": "fcc8cb34102b7188780b7cb7373eafda4c708bea291e5a2f022c4c60f5fd1096",
+ "chunks": [
+  {
+   "url": "https://air-quality-api.open-meteo.com/v1/air-quality?latitude=-6.8&longitude=107.3&hourly=pm2_5%2Ccarbon_monoxide%2Cnitrogen_dioxide%2Csulphur_dioxide%2Caerosol_optical_depth%2Cdust&start_date=2023-12-12&end_date=2023-12-31&timezone=Asia%2FBangkok",
+   "start": "2023-12-12",
+   "end": "2023-12-31",
+   "retrieved_utc": "2026-12-13T11:03:49+00:00",
+   "lat": -6.7999954,
+   "lon": 107.30002,
+   "elevation": 259.0
+  },
+  {
+   "url": "https://air-quality-api.open-meteo.com/v1/air-quality?latitude=-6.8&longitude=107.3&hourly=pm2_5%2Ccarbon_monoxide%2Cnitrogen_dioxide%2Csulphur_dioxide%2Caerosol_optical_depth%2Cdust&start_date=2024-01-01&end_date=2024-12-31&timezone=Asia%2FBangkok",
+   "start": "2024-01-01",
+   "end": "2024-12-31",
+   "retrieved_utc": "2026-12-13T11:03:54+00:00",
+   "lat": -6.7999954,
+   "lon": 107.30002,
+   "elevation": 259.0
+  },
+  {
+   "url": "https://air-quality-api.open-meteo.com/v1/air-quality?latitude=-6.8&longitude=107.3&hourly=pm2_5%2Ccarbon_monoxide%2Cnitrogen_dioxide%2Csulphur_dioxide%2Caerosol_optical_depth%2Cdust&start_date=2025-01-01&end_date=2025-12-31&timezone=Asia%2FBangkok",
+   "start": "2025-01-01",
+   "end": "2025-12-31",
+   "retrieved_utc": "2026-12-13T11:03:59+00:00",
+   "lat": -6.7999954,
+   "lon": 107.30002,
+   "elevation": 259.0
+  },
+  {
+   "url": "https://air-quality-api.open-meteo.com/v1/air-quality?latitude=-6.8&longitude=107.3&hourly=pm2_5%2Ccarbon_monoxide%2Cnitrogen_dioxide%2Csulphur_dioxide%2Caerosol_optical_depth%2Cdust&start_date=2026-01-01&end_date=2026-12-12&timezone=Asia%2FBangkok",
+   "start": "2026-01-01",
+   "end": "2026-12-12",
+   "retrieved_utc": "2026-12-13T11:05:44+00:00",
+   "lat": -6.7999954,
+   "lon": 107.30002,
+   "elevation": 259.0
+  }
+ ],
+ "units": {
+  "time": "iso8601",
+  "pm2_5": "\u03bcg/m\u00b3",
+  "carbon_monoxide": "\u03bcg/m\u00b3",
+  "nitrogen_dioxide": "\u03bcg/m\u00b3",
+  "sulphur_dioxide": "\u03bcg/m\u00b3",
+  "aerosol_optical_depth": "",
+  "dust": "\u03bcg/m\u00b3"
+ }
+}

@@ -1,0 +1,13 @@
+site,horizon,item,reason,nan_frac
+JKT,12,ammonia_lag0,>30% NaN in training,1.0
+JKT,12,ammonia_mean24,>30% NaN in training,1.0
+JKT,12,lapse_source,T925-T1000,
+JKT,24,ammonia_lag0,>30% NaN in training,1.0
+JKT,24,ammonia_mean24,>30% NaN in training,1.0
+JKT,24,lapse_source,T925-T1000,
+KRW,12,ammonia_lag0,>30% NaN in training,1.0
+KRW,12,ammonia_mean24,>30% NaN in training,1.0
+KRW,12,lapse_source,T925-T1000,
+KRW,24,ammonia_lag0,>30% NaN in training,1.0
+KRW,24,ammonia_mean24,>30% NaN in training,1.0
+KRW,24,lapse_source,T925-T1000,

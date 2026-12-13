@@ -1,0 +1,45 @@
+{
+ "file": "KRWringW_aq_early.csv",
+ "product": "aq",
+ "endpoint": "https://air-quality-api.open-meteo.com/v1/air-quality",
+ "params": {
+  "latitude": -6.3,
+  "longitude": 106.8,
+  "hourly": "pm2_5,carbon_monoxide,nitrogen_dioxide,sulphur_dioxide,aerosol_optical_depth,dust"
+ },
+ "period_requested": [
+  "2022-08-01",
+  "2023-12-11"
+ ],
+ "rows": 11952,
+ "sha256": "fccaba06879329ca21d4767690f0eee13dbde54956ae6b5a5099d7747fdbde37",
+ "chunks": [
+  {
+   "url": "https://air-quality-api.open-meteo.com/v1/air-quality?latitude=-6.3&longitude=106.8&hourly=pm2_5%2Ccarbon_monoxide%2Cnitrogen_dioxide%2Csulphur_dioxide%2Caerosol_optical_depth%2Cdust&start_date=2022-08-01&end_date=2022-12-31&timezone=Asia%2FBangkok",
+   "start": "2022-08-01",
+   "end": "2022-12-31",
+   "retrieved_utc": "2026-12-13T11:21:52+00:00",
+   "lat": -6.2999954,
+   "lon": 106.80002,
+   "elevation": 43.0
+  },
+  {
+   "url": "https://air-quality-api.open-meteo.com/v1/air-quality?latitude=-6.3&longitude=106.8&hourly=pm2_5%2Ccarbon_monoxide%2Cnitrogen_dioxide%2Csulphur_dioxide%2Caerosol_optical_depth%2Cdust&start_date=2023-01-01&end_date=2023-12-11&timezone=Asia%2FBangkok",
+   "start": "2023-01-01",
+   "end": "2023-12-11",
+   "retrieved_utc": "2026-12-13T11:23:37+00:00",
+   "lat": -6.2999954,
+   "lon": 106.80002,
+   "elevation": 43.0
+  }
+ ],
+ "units": {
+  "time": "iso8601",
+  "pm2_5": "\u03bcg/m\u00b3",
+  "carbon_monoxide": "\u03bcg/m\u00b3",
+  "nitrogen_dioxide": "\u03bcg/m\u00b3",
+  "sulphur_dioxide": "\u03bcg/m\u00b3",
+  "aerosol_optical_depth": "",
+  "dust": "\u03bcg/m\u00b3"
+ }
+}
